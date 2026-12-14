@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-11T15:27:56.031Z",
-  "date": "2026/12/11",
-  "time": "23:27:56",
+  "ts": "2026-12-14T14:36:00.521Z",
+  "date": "2026/12/14",
+  "time": "22:36:00",
   "pipeline": "v2.0-auto",
   "mode": "scheduled",
   "freshness": "latest",
@@ -10,7 +10,7 @@
     "totalNews": 60,
     "sectorsCovered": 5,
     "stocksSelected": 10,
-    "avgScore": 86
+    "avgScore": 87
   },
   "results": [
     {
@@ -31,10 +31,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 15.93,
-      "change": -3.28,
-      "volume": 36123880,
-      "quoteTime": "2026-12-11 15:34:59",
+      "price": 15.92,
+      "change": -0.06,
+      "volume": 29077617,
+      "quoteTime": "2026-12-14 15:34:58",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -49,22 +49,47 @@
       "gapProduct": "半导体级钼",
       "duration": "矿开3-5年",
       "severity": "high",
-      "score": 90,
+      "score": 93,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 12.46,
-      "change": -1.03,
-      "volume": 105807831,
-      "quoteTime": "2026-12-11 15:34:59",
+      "price": 12.52,
+      "change": 0.48,
+      "volume": 93489314,
+      "quoteTime": "2026-12-14 15:34:58",
       "newsCount": 0,
       "newsSamples": []
     },
     {
       "rank": 3,
+      "code": "605589",
+      "name": "圣泉集团",
+      "sector": "PPE树脂→CCL→PCB",
+      "title": "PPE树脂国产唯一认证",
+      "share": "国内头部CCL企业唯一供应商",
+      "trigger": "沙特朱拜勒停产(全球70%PPE供应)",
+      "gapProduct": "PPE树脂/高端覆铜板",
+      "duration": "至少至2027",
+      "severity": "critical",
+      "score": 93,
+      "scoreBreakdown": {
+        "base": 86,
+        "news": 0,
+        "quote": 5,
+        "trend": 2
+      },
+      "price": 26.27,
+      "change": 0.69,
+      "volume": 10685232,
+      "quoteTime": "2026-12-14 15:34:58",
+      "newsCount": 0,
+      "newsSamples": []
+    },
+    {
+      "rank": 4,
       "code": "300408",
       "name": "三环集团",
       "sector": "MLCC 被动元器件",
@@ -81,35 +106,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 67.2,
-      "change": -2.04,
-      "volume": 34499950,
-      "quoteTime": "2026-12-11 15:35:00",
-      "newsCount": 0,
-      "newsSamples": []
-    },
-    {
-      "rank": 4,
-      "code": "605589",
-      "name": "圣泉集团",
-      "sector": "PPE树脂→CCL→PCB",
-      "title": "PPE树脂国产唯一认证",
-      "share": "国内头部CCL企业唯一供应商",
-      "trigger": "沙特朱拜勒停产(全球70%PPE供应)",
-      "gapProduct": "PPE树脂/高端覆铜板",
-      "duration": "至少至2027",
-      "severity": "critical",
-      "score": 90,
-      "scoreBreakdown": {
-        "base": 86,
-        "news": 0,
-        "quote": 5,
-        "trend": -1
-      },
-      "price": 26.09,
-      "change": -1.66,
-      "volume": 13111235,
-      "quoteTime": "2026-12-11 15:34:59",
+      "price": 66.63,
+      "change": -0.85,
+      "volume": 24550304,
+      "quoteTime": "2026-12-14 15:35:45",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -131,10 +131,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 64.17,
-      "change": -1.96,
-      "volume": 49309836,
-      "quoteTime": "2026-12-11 15:34:59",
+      "price": 64.02,
+      "change": -0.23,
+      "volume": 38353725,
+      "quoteTime": "2026-12-14 15:34:58",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -156,10 +156,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 144.8,
-      "change": -3.29,
-      "volume": 33811930,
-      "quoteTime": "2026-12-11 15:34:59",
+      "price": 142.11,
+      "change": -1.86,
+      "volume": 17613144,
+      "quoteTime": "2026-12-14 15:34:58",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -174,17 +174,17 @@
       "gapProduct": "PPE树脂/高端覆铜板",
       "duration": "至少至2027",
       "severity": "critical",
-      "score": 82,
+      "score": 85,
       "scoreBreakdown": {
         "base": 78,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 221.63,
-      "change": -2.08,
-      "volume": 11793483,
-      "quoteTime": "2026-12-11 15:35:45",
+      "price": 222.79,
+      "change": 0.52,
+      "volume": 10282410,
+      "quoteTime": "2026-12-14 15:35:30",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -206,10 +206,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 26.41,
-      "change": -0.97,
-      "volume": 6407600,
-      "quoteTime": "2026-12-11 15:34:59",
+      "price": 26.33,
+      "change": -0.3,
+      "volume": 5585700,
+      "quoteTime": "2026-12-14 15:34:58",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -231,10 +231,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 143.69,
-      "change": -2.52,
-      "volume": 31960094,
-      "quoteTime": "2026-12-11 15:34:59",
+      "price": 139.96,
+      "change": -2.6,
+      "volume": 27813823,
+      "quoteTime": "2026-12-14 15:34:58",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -249,17 +249,17 @@
       "gapProduct": "高容MLCC",
       "duration": "结构性长期",
       "severity": "high",
-      "score": 76,
+      "score": 79,
       "scoreBreakdown": {
         "base": 72,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 30.04,
-      "change": -2.09,
-      "volume": 70145145,
-      "quoteTime": "2026-12-11 15:35:45",
+      "price": 30.06,
+      "change": 0.07,
+      "volume": 49810629,
+      "quoteTime": "2026-12-14 15:35:45",
       "newsCount": 0,
       "newsSamples": []
     }
