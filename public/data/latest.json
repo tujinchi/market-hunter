@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-17T06:14:40.537Z",
-  "date": "2026/12/17",
-  "time": "14:14:40",
+  "ts": "2026-12-18T05:40:18.027Z",
+  "date": "2026/12/18",
+  "time": "13:40:18",
   "pipeline": "v2.0-auto",
   "mode": "scheduled",
   "freshness": "latest",
@@ -10,7 +10,7 @@
     "totalNews": 60,
     "sectorsCovered": 5,
     "stocksSelected": 10,
-    "avgScore": 88
+    "avgScore": 86
   },
   "results": [
     {
@@ -31,10 +31,10 @@
         "quote": 5,
         "trend": 2
       },
-      "price": 16.26,
-      "change": 2.85,
-      "volume": 33958047,
-      "quoteTime": "2026-12-17 14:14:36",
+      "price": 16.41,
+      "change": 1.36,
+      "volume": 24476924,
+      "quoteTime": "2026-12-18 13:40:13",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -49,17 +49,17 @@
       "gapProduct": "半导体级钼",
       "duration": "矿开3-5年",
       "severity": "high",
-      "score": 93,
+      "score": 90,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": 2
+        "trend": -1
       },
       "price": 12.47,
-      "change": 0.56,
-      "volume": 61688363,
-      "quoteTime": "2026-12-17 14:14:37",
+      "change": -0.24,
+      "volume": 63232541,
+      "quoteTime": "2026-12-18 13:40:16",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -74,17 +74,17 @@
       "gapProduct": "高容MLCC",
       "duration": "结构性长期",
       "severity": "high",
-      "score": 93,
+      "score": 90,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": 2
+        "trend": -1
       },
-      "price": 69.64,
-      "change": 3.02,
-      "volume": 36196098,
-      "quoteTime": "2026-12-17 14:14:36",
+      "price": 68.27,
+      "change": -1.9,
+      "volume": 20467710,
+      "quoteTime": "2026-12-18 13:40:15",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -99,17 +99,17 @@
       "gapProduct": "PPE树脂/高端覆铜板",
       "duration": "至少至2027",
       "severity": "critical",
-      "score": 93,
+      "score": 90,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": 2
+        "trend": -1
       },
-      "price": 27.08,
-      "change": 0.78,
-      "volume": 9776599,
-      "quoteTime": "2026-12-17 14:14:38",
+      "price": 26.54,
+      "change": -1.56,
+      "volume": 7085201,
+      "quoteTime": "2026-12-18 13:40:14",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -124,17 +124,17 @@
       "gapProduct": "PPE树脂/高端覆铜板",
       "duration": "至少至2027",
       "severity": "critical",
-      "score": 90,
+      "score": 87,
       "scoreBreakdown": {
         "base": 83,
         "news": 0,
         "quote": 5,
-        "trend": 2
+        "trend": -1
       },
-      "price": 66.93,
-      "change": 3.64,
-      "volume": 60861914,
-      "quoteTime": "2026-12-17 14:14:39",
+      "price": 65.3,
+      "change": -2.07,
+      "volume": 41082878,
+      "quoteTime": "2026-12-18 13:40:16",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -149,17 +149,17 @@
       "gapProduct": "存储模组/DRAM/NAND",
       "duration": "至2028",
       "severity": "critical",
-      "score": 89,
+      "score": 86,
       "scoreBreakdown": {
         "base": 82,
         "news": 0,
         "quote": 5,
-        "trend": 2
+        "trend": -1
       },
-      "price": 144.45,
-      "change": 1.01,
-      "volume": 10163242,
-      "quoteTime": "2026-12-17 14:14:38",
+      "price": 140.84,
+      "change": -1.94,
+      "volume": 7875706,
+      "quoteTime": "2026-12-18 13:40:13",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -174,47 +174,22 @@
       "gapProduct": "PPE树脂/高端覆铜板",
       "duration": "至少至2027",
       "severity": "critical",
-      "score": 85,
+      "score": 82,
       "scoreBreakdown": {
         "base": 78,
         "news": 0,
         "quote": 5,
-        "trend": 2
+        "trend": -1
       },
-      "price": 219.53,
-      "change": 2.45,
-      "volume": 14819596,
-      "quoteTime": "2026-12-17 14:14:39",
+      "price": 217.37,
+      "change": -0.56,
+      "volume": 10343784,
+      "quoteTime": "2026-12-18 13:40:15",
       "newsCount": 0,
       "newsSamples": []
     },
     {
       "rank": 8,
-      "code": "688008",
-      "name": "澜起科技",
-      "sector": "存储芯片",
-      "title": "DDR5内存接口全球40%+",
-      "share": "AI服务器DDR5量价齐升",
-      "trigger": "CSP锁死2027-2028全部DRAM/NAND产能",
-      "gapProduct": "存储模组/DRAM/NAND",
-      "duration": "至2028",
-      "severity": "critical",
-      "score": 83,
-      "scoreBreakdown": {
-        "base": 76,
-        "news": 0,
-        "quote": 5,
-        "trend": 2
-      },
-      "price": 150,
-      "change": 2.42,
-      "volume": 22519966,
-      "quoteTime": "2026-12-17 14:14:38",
-      "newsCount": 0,
-      "newsSamples": []
-    },
-    {
-      "rank": 9,
       "code": "605090",
       "name": "九丰能源",
       "sector": "氦气",
@@ -231,10 +206,35 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 26.33,
-      "change": -0.68,
-      "volume": 3962100,
-      "quoteTime": "2026-12-17 14:14:36",
+      "price": 25.93,
+      "change": -1.22,
+      "volume": 4063995,
+      "quoteTime": "2026-12-18 13:40:16",
+      "newsCount": 0,
+      "newsSamples": []
+    },
+    {
+      "rank": 9,
+      "code": "688008",
+      "name": "澜起科技",
+      "sector": "存储芯片",
+      "title": "DDR5内存接口全球40%+",
+      "share": "AI服务器DDR5量价齐升",
+      "trigger": "CSP锁死2027-2028全部DRAM/NAND产能",
+      "gapProduct": "存储模组/DRAM/NAND",
+      "duration": "至2028",
+      "severity": "critical",
+      "score": 80,
+      "scoreBreakdown": {
+        "base": 76,
+        "news": 0,
+        "quote": 5,
+        "trend": -1
+      },
+      "price": 148.05,
+      "change": -1.27,
+      "volume": 14269111,
+      "quoteTime": "2026-12-18 13:40:15",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -249,17 +249,17 @@
       "gapProduct": "高容MLCC",
       "duration": "结构性长期",
       "severity": "high",
-      "score": 79,
+      "score": 76,
       "scoreBreakdown": {
         "base": 72,
         "news": 0,
         "quote": 5,
-        "trend": 2
+        "trend": -1
       },
-      "price": 30.92,
-      "change": 2.45,
-      "volume": 53635851,
-      "quoteTime": "2026-12-17 14:14:39",
+      "price": 29.94,
+      "change": -2.6,
+      "volume": 35384526,
+      "quoteTime": "2026-12-18 13:40:15",
       "newsCount": 0,
       "newsSamples": []
     }
