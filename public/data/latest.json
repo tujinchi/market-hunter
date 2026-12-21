@@ -1,16 +1,16 @@
 {
-  "ts": "2026-12-18T05:40:18.027Z",
-  "date": "2026/12/18",
-  "time": "13:40:18",
+  "ts": "2026-12-21T05:57:21.035Z",
+  "date": "2026/12/21",
+  "time": "13:57:21",
   "pipeline": "v2.0-auto",
   "mode": "scheduled",
   "freshness": "latest",
   "dataSource": "新浪财经 + 东方财富",
   "summary": {
-    "totalNews": 60,
+    "totalNews": 0,
     "sectorsCovered": 5,
     "stocksSelected": 10,
-    "avgScore": 86
+    "avgScore": 88
   },
   "results": [
     {
@@ -31,10 +31,10 @@
         "quote": 5,
         "trend": 2
       },
-      "price": 16.41,
-      "change": 1.36,
-      "volume": 24476924,
-      "quoteTime": "2026-12-18 13:40:13",
+      "price": 16.74,
+      "change": 2.39,
+      "volume": 20445300,
+      "quoteTime": "2026-12-21 13:57:19",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -49,17 +49,17 @@
       "gapProduct": "半导体级钼",
       "duration": "矿开3-5年",
       "severity": "high",
-      "score": 90,
+      "score": 93,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 12.47,
-      "change": -0.24,
-      "volume": 63232541,
-      "quoteTime": "2026-12-18 13:40:16",
+      "price": 12.58,
+      "change": 0.4,
+      "volume": 71401723,
+      "quoteTime": "2026-12-21 13:57:19",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -74,17 +74,17 @@
       "gapProduct": "高容MLCC",
       "duration": "结构性长期",
       "severity": "high",
-      "score": 90,
+      "score": 93,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 68.27,
-      "change": -1.9,
-      "volume": 20467710,
-      "quoteTime": "2026-12-18 13:40:15",
+      "price": 68.59,
+      "change": 0.87,
+      "volume": 17854718,
+      "quoteTime": "2026-12-21 13:57:18",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -99,17 +99,17 @@
       "gapProduct": "PPE树脂/高端覆铜板",
       "duration": "至少至2027",
       "severity": "critical",
-      "score": 90,
+      "score": 93,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 26.54,
-      "change": -1.56,
-      "volume": 7085201,
-      "quoteTime": "2026-12-18 13:40:14",
+      "price": 26.85,
+      "change": 0.94,
+      "volume": 8049784,
+      "quoteTime": "2026-12-21 13:57:17",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -131,10 +131,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 65.3,
-      "change": -2.07,
-      "volume": 41082878,
-      "quoteTime": "2026-12-18 13:40:16",
+      "price": 65.39,
+      "change": -0.06,
+      "volume": 32622785,
+      "quoteTime": "2026-12-21 13:57:18",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -156,15 +156,40 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 140.84,
-      "change": -1.94,
-      "volume": 7875706,
-      "quoteTime": "2026-12-18 13:40:13",
+      "price": 141.91,
+      "change": -0.06,
+      "volume": 6070676,
+      "quoteTime": "2026-12-21 13:57:19",
       "newsCount": 0,
       "newsSamples": []
     },
     {
       "rank": 7,
+      "code": "605090",
+      "name": "九丰能源",
+      "sector": "氦气",
+      "title": "国产提氦稀缺标的",
+      "share": "BOG提氦150万方/年",
+      "trigger": "卡塔尔+俄罗斯双断供(占中国进口98.6%)",
+      "gapProduct": "高纯氦气",
+      "duration": "至2027底",
+      "severity": "critical",
+      "score": 85,
+      "scoreBreakdown": {
+        "base": 78,
+        "news": 0,
+        "quote": 5,
+        "trend": 2
+      },
+      "price": 26.19,
+      "change": 1.2,
+      "volume": 4877830,
+      "quoteTime": "2026-12-21 13:57:18",
+      "newsCount": 0,
+      "newsSamples": []
+    },
+    {
+      "rank": 8,
       "code": "002916",
       "name": "深南电路",
       "sector": "PPE树脂→CCL→PCB",
@@ -181,35 +206,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 217.37,
-      "change": -0.56,
-      "volume": 10343784,
-      "quoteTime": "2026-12-18 13:40:15",
-      "newsCount": 0,
-      "newsSamples": []
-    },
-    {
-      "rank": 8,
-      "code": "605090",
-      "name": "九丰能源",
-      "sector": "氦气",
-      "title": "国产提氦稀缺标的",
-      "share": "BOG提氦150万方/年",
-      "trigger": "卡塔尔+俄罗斯双断供(占中国进口98.6%)",
-      "gapProduct": "高纯氦气",
-      "duration": "至2027底",
-      "severity": "critical",
-      "score": 82,
-      "scoreBreakdown": {
-        "base": 78,
-        "news": 0,
-        "quote": 5,
-        "trend": -1
-      },
-      "price": 25.93,
-      "change": -1.22,
-      "volume": 4063995,
-      "quoteTime": "2026-12-18 13:40:16",
+      "price": 213.21,
+      "change": -1.9,
+      "volume": 8915362,
+      "quoteTime": "2026-12-21 13:57:18",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -231,10 +231,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 148.05,
-      "change": -1.27,
-      "volume": 14269111,
-      "quoteTime": "2026-12-18 13:40:15",
+      "price": 148,
+      "change": -1.06,
+      "volume": 12096872,
+      "quoteTime": "2026-12-21 13:57:18",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -249,17 +249,17 @@
       "gapProduct": "高容MLCC",
       "duration": "结构性长期",
       "severity": "high",
-      "score": 76,
+      "score": 79,
       "scoreBreakdown": {
         "base": 72,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 29.94,
-      "change": -2.6,
-      "volume": 35384526,
-      "quoteTime": "2026-12-18 13:40:15",
+      "price": 30.35,
+      "change": 1.88,
+      "volume": 29902663,
+      "quoteTime": "2026-12-21 13:57:18",
       "newsCount": 0,
       "newsSamples": []
     }
