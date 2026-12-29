@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-28T07:03:48.051Z",
-  "date": "2026/12/28",
-  "time": "15:03:48",
+  "ts": "2026-12-29T07:28:48.296Z",
+  "date": "2026/12/29",
+  "time": "15:28:48",
   "pipeline": "v2.0-auto",
   "mode": "scheduled",
   "freshness": "latest",
@@ -10,7 +10,7 @@
     "totalNews": 60,
     "sectorsCovered": 5,
     "stocksSelected": 10,
-    "avgScore": 87
+    "avgScore": 88
   },
   "results": [
     {
@@ -24,17 +24,17 @@
       "gapProduct": "半导体级钼",
       "duration": "矿开3-5年",
       "severity": "high",
-      "score": 94,
+      "score": 97,
       "scoreBreakdown": {
         "base": 90,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 17.14,
-      "change": -0.06,
-      "volume": 34436389,
-      "quoteTime": "2026-12-28 15:00:01",
+      "price": 17.35,
+      "change": 1.23,
+      "volume": 29131025,
+      "quoteTime": "2026-12-29 15:28:46",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -56,40 +56,15 @@
         "quote": 5,
         "trend": 2
       },
-      "price": 59.53,
-      "change": 2.62,
-      "volume": 39707817,
-      "quoteTime": "2026-12-28 15:00:00",
+      "price": 60.87,
+      "change": 2.25,
+      "volume": 29899537,
+      "quoteTime": "2026-12-29 15:28:15",
       "newsCount": 0,
       "newsSamples": []
     },
     {
       "rank": 3,
-      "code": "605589",
-      "name": "圣泉集团",
-      "sector": "PPE树脂→CCL→PCB",
-      "title": "PPE树脂国产唯一认证",
-      "share": "国内头部CCL企业唯一供应商",
-      "trigger": "沙特朱拜勒停产(全球70%PPE供应)",
-      "gapProduct": "PPE树脂/高端覆铜板",
-      "duration": "至少至2027",
-      "severity": "critical",
-      "score": 93,
-      "scoreBreakdown": {
-        "base": 86,
-        "news": 0,
-        "quote": 5,
-        "trend": 2
-      },
-      "price": 25.38,
-      "change": 0.75,
-      "volume": 8961538,
-      "quoteTime": "2026-12-28 15:00:00",
-      "newsCount": 0,
-      "newsSamples": []
-    },
-    {
-      "rank": 4,
       "code": "603993",
       "name": "洛阳钼业",
       "sector": "钼金属（半导体级）",
@@ -106,10 +81,35 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 12.15,
-      "change": -1.22,
-      "volume": 133006727,
-      "quoteTime": "2026-12-28 15:00:00",
+      "price": 12.05,
+      "change": -0.82,
+      "volume": 100895016,
+      "quoteTime": "2026-12-29 15:28:46",
+      "newsCount": 0,
+      "newsSamples": []
+    },
+    {
+      "rank": 4,
+      "code": "605589",
+      "name": "圣泉集团",
+      "sector": "PPE树脂→CCL→PCB",
+      "title": "PPE树脂国产唯一认证",
+      "share": "国内头部CCL企业唯一供应商",
+      "trigger": "沙特朱拜勒停产(全球70%PPE供应)",
+      "gapProduct": "PPE树脂/高端覆铜板",
+      "duration": "至少至2027",
+      "severity": "critical",
+      "score": 90,
+      "scoreBreakdown": {
+        "base": 86,
+        "news": 0,
+        "quote": 5,
+        "trend": -1
+      },
+      "price": 25.3,
+      "change": -0.32,
+      "volume": 9665100,
+      "quoteTime": "2026-12-29 15:28:46",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -131,10 +131,10 @@
         "quote": 5,
         "trend": 2
       },
-      "price": 55.5,
-      "change": 2.25,
-      "volume": 49471763,
-      "quoteTime": "2026-12-28 15:00:00",
+      "price": 56.05,
+      "change": 0.99,
+      "volume": 39415591,
+      "quoteTime": "2026-12-29 15:28:46",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -156,10 +156,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 125.22,
-      "change": -3.95,
-      "volume": 8920267,
-      "quoteTime": "2026-12-28 15:00:00",
+      "price": 123.2,
+      "change": -1.61,
+      "volume": 8649797,
+      "quoteTime": "2026-12-29 15:28:46",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -181,15 +181,40 @@
         "quote": 5,
         "trend": 2
       },
-      "price": 175.52,
-      "change": 1.2,
-      "volume": 10644022,
-      "quoteTime": "2026-12-28 15:00:00",
+      "price": 176.9,
+      "change": 0.79,
+      "volume": 9429862,
+      "quoteTime": "2026-12-29 15:28:45",
       "newsCount": 0,
       "newsSamples": []
     },
     {
       "rank": 8,
+      "code": "688008",
+      "name": "澜起科技",
+      "sector": "存储芯片",
+      "title": "DDR5内存接口全球40%+",
+      "share": "AI服务器DDR5量价齐升",
+      "trigger": "CSP锁死2027-2028全部DRAM/NAND产能",
+      "gapProduct": "存储模组/DRAM/NAND",
+      "duration": "至2028",
+      "severity": "critical",
+      "score": 83,
+      "scoreBreakdown": {
+        "base": 76,
+        "news": 0,
+        "quote": 5,
+        "trend": 2
+      },
+      "price": 136.1,
+      "change": 2.18,
+      "volume": 15854318,
+      "quoteTime": "2026-12-29 15:28:46",
+      "newsCount": 0,
+      "newsSamples": []
+    },
+    {
+      "rank": 9,
       "code": "605090",
       "name": "九丰能源",
       "sector": "氦气",
@@ -206,35 +231,10 @@
         "quote": 5,
         "trend": -1
       },
-      "price": 25.76,
-      "change": -0.62,
-      "volume": 3345900,
-      "quoteTime": "2026-12-28 15:00:00",
-      "newsCount": 0,
-      "newsSamples": []
-    },
-    {
-      "rank": 9,
-      "code": "688008",
-      "name": "澜起科技",
-      "sector": "存储芯片",
-      "title": "DDR5内存接口全球40%+",
-      "share": "AI服务器DDR5量价齐升",
-      "trigger": "CSP锁死2027-2028全部DRAM/NAND产能",
-      "gapProduct": "存储模组/DRAM/NAND",
-      "duration": "至2028",
-      "severity": "critical",
-      "score": 80,
-      "scoreBreakdown": {
-        "base": 76,
-        "news": 0,
-        "quote": 5,
-        "trend": -1
-      },
-      "price": 133.2,
-      "change": -1.81,
-      "volume": 17344538,
-      "quoteTime": "2026-12-28 15:00:00",
+      "price": 25.5,
+      "change": -1.01,
+      "volume": 5598863,
+      "quoteTime": "2026-12-29 15:00:02",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -256,10 +256,10 @@
         "quote": 5,
         "trend": 2
       },
-      "price": 26.26,
-      "change": 2.46,
-      "volume": 42192310,
-      "quoteTime": "2026-12-28 15:00:00",
+      "price": 26.76,
+      "change": 1.9,
+      "volume": 38521245,
+      "quoteTime": "2026-12-29 15:28:45",
       "newsCount": 0,
       "newsSamples": []
     }
