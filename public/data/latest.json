@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-30T06:55:02.456Z",
-  "date": "2026/12/30",
-  "time": "14:55:02",
+  "ts": "2026-12-31T06:57:18.791Z",
+  "date": "2026/12/31",
+  "time": "14:57:18",
   "pipeline": "v2.0-auto",
   "mode": "scheduled",
   "freshness": "latest",
@@ -10,36 +10,11 @@
     "totalNews": 60,
     "sectorsCovered": 5,
     "stocksSelected": 10,
-    "avgScore": 86
+    "avgScore": 88
   },
   "results": [
     {
       "rank": 1,
-      "code": "603993",
-      "name": "洛阳钼业",
-      "sector": "钼金属（半导体级）",
-      "title": "全球前五钼生产商",
-      "share": "多金属矿巨头",
-      "trigger": "SK海力士375层NAND用钼替代钨",
-      "gapProduct": "半导体级钼",
-      "duration": "矿开3-5年",
-      "severity": "high",
-      "score": 93,
-      "scoreBreakdown": {
-        "base": 86,
-        "news": 0,
-        "quote": 5,
-        "trend": 2
-      },
-      "price": 12.17,
-      "change": 1,
-      "volume": 136438398,
-      "quoteTime": "2026-12-30 14:54:59",
-      "newsCount": 0,
-      "newsSamples": []
-    },
-    {
-      "rank": 2,
       "code": "601958",
       "name": "金钼股份",
       "sector": "钼金属（半导体级）",
@@ -49,22 +24,22 @@
       "gapProduct": "半导体级钼",
       "duration": "矿开3-5年",
       "severity": "high",
-      "score": 92,
+      "score": 97,
       "scoreBreakdown": {
         "base": 90,
         "news": 0,
         "quote": 5,
-        "trend": -3
+        "trend": 2
       },
-      "price": 18.22,
-      "change": 5.01,
-      "volume": 56508543,
-      "quoteTime": "2026-12-30 14:55:01",
+      "price": 18.81,
+      "change": 3.29,
+      "volume": 61129504,
+      "quoteTime": "2026-12-31 14:57:16",
       "newsCount": 0,
       "newsSamples": []
     },
     {
-      "rank": 3,
+      "rank": 2,
       "code": "300408",
       "name": "三环集团",
       "sector": "MLCC 被动元器件",
@@ -74,22 +49,22 @@
       "gapProduct": "高容MLCC",
       "duration": "结构性长期",
       "severity": "high",
-      "score": 90,
+      "score": 93,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 59.47,
-      "change": -2.3,
-      "volume": 25702216,
-      "quoteTime": "2026-12-30 14:55:00",
+      "price": 60.01,
+      "change": 0.64,
+      "volume": 25181134,
+      "quoteTime": "2026-12-31 14:57:09",
       "newsCount": 0,
       "newsSamples": []
     },
     {
-      "rank": 4,
+      "rank": 3,
       "code": "605589",
       "name": "圣泉集团",
       "sector": "PPE树脂→CCL→PCB",
@@ -99,22 +74,22 @@
       "gapProduct": "PPE树脂/高端覆铜板",
       "duration": "至少至2027",
       "severity": "critical",
-      "score": 90,
+      "score": 93,
       "scoreBreakdown": {
         "base": 86,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 25.16,
-      "change": -0.55,
-      "volume": 9839600,
-      "quoteTime": "2026-12-30 14:54:59",
+      "price": 25.35,
+      "change": 0.76,
+      "volume": 10065333,
+      "quoteTime": "2026-12-31 14:57:16",
       "newsCount": 0,
       "newsSamples": []
     },
     {
-      "rank": 5,
+      "rank": 4,
       "code": "600183",
       "name": "生益科技",
       "sector": "PPE树脂→CCL→PCB",
@@ -124,22 +99,22 @@
       "gapProduct": "PPE树脂/高端覆铜板",
       "duration": "至少至2027",
       "severity": "critical",
-      "score": 87,
+      "score": 90,
       "scoreBreakdown": {
         "base": 83,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 55.53,
-      "change": -0.93,
-      "volume": 39075695,
-      "quoteTime": "2026-12-30 14:55:01",
+      "price": 56.3,
+      "change": 1.2,
+      "volume": 34824242,
+      "quoteTime": "2026-12-31 14:57:15",
       "newsCount": 0,
       "newsSamples": []
     },
     {
-      "rank": 6,
+      "rank": 5,
       "code": "688525",
       "name": "佰维存储",
       "sector": "存储芯片",
@@ -149,22 +124,72 @@
       "gapProduct": "存储模组/DRAM/NAND",
       "duration": "至2028",
       "severity": "critical",
-      "score": 86,
+      "score": 89,
       "scoreBreakdown": {
         "base": 82,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 120.29,
-      "change": -2.36,
-      "volume": 7662072,
-      "quoteTime": "2026-12-30 14:54:59",
+      "price": 122.48,
+      "change": 1.81,
+      "volume": 7988883,
+      "quoteTime": "2026-12-31 14:57:17",
+      "newsCount": 0,
+      "newsSamples": []
+    },
+    {
+      "rank": 6,
+      "code": "603993",
+      "name": "洛阳钼业",
+      "sector": "钼金属（半导体级）",
+      "title": "全球前五钼生产商",
+      "share": "多金属矿巨头",
+      "trigger": "SK海力士375层NAND用钼替代钨",
+      "gapProduct": "半导体级钼",
+      "duration": "矿开3-5年",
+      "severity": "high",
+      "score": 88,
+      "scoreBreakdown": {
+        "base": 86,
+        "news": 0,
+        "quote": 5,
+        "trend": -3
+      },
+      "price": 13.38,
+      "change": 10.03,
+      "volume": 404820482,
+      "quoteTime": "2026-12-31 14:57:17",
       "newsCount": 0,
       "newsSamples": []
     },
     {
       "rank": 7,
+      "code": "002916",
+      "name": "深南电路",
+      "sector": "PPE树脂→CCL→PCB",
+      "title": "AI服务器PCB龙头",
+      "share": "高多层PCB国内领先",
+      "trigger": "沙特朱拜勒停产(全球70%PPE供应)",
+      "gapProduct": "PPE树脂/高端覆铜板",
+      "duration": "至少至2027",
+      "severity": "critical",
+      "score": 85,
+      "scoreBreakdown": {
+        "base": 78,
+        "news": 0,
+        "quote": 5,
+        "trend": 2
+      },
+      "price": 181.01,
+      "change": 3.05,
+      "volume": 11575511,
+      "quoteTime": "2026-12-31 14:57:09",
+      "newsCount": 0,
+      "newsSamples": []
+    },
+    {
+      "rank": 8,
       "code": "605090",
       "name": "九丰能源",
       "sector": "氦气",
@@ -181,35 +206,10 @@
         "quote": 5,
         "trend": 2
       },
-      "price": 25.57,
-      "change": 0.27,
-      "volume": 4577243,
-      "quoteTime": "2026-12-30 14:54:59",
-      "newsCount": 0,
-      "newsSamples": []
-    },
-    {
-      "rank": 8,
-      "code": "002916",
-      "name": "深南电路",
-      "sector": "PPE树脂→CCL→PCB",
-      "title": "AI服务器PCB龙头",
-      "share": "高多层PCB国内领先",
-      "trigger": "沙特朱拜勒停产(全球70%PPE供应)",
-      "gapProduct": "PPE树脂/高端覆铜板",
-      "duration": "至少至2027",
-      "severity": "critical",
-      "score": 82,
-      "scoreBreakdown": {
-        "base": 78,
-        "news": 0,
-        "quote": 5,
-        "trend": -1
-      },
-      "price": 175.35,
-      "change": -0.88,
-      "volume": 7789906,
-      "quoteTime": "2026-12-30 14:55:00",
+      "price": 26.27,
+      "change": 2.66,
+      "volume": 6850405,
+      "quoteTime": "2026-12-31 14:57:15",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -224,17 +224,17 @@
       "gapProduct": "存储模组/DRAM/NAND",
       "duration": "至2028",
       "severity": "critical",
-      "score": 80,
+      "score": 83,
       "scoreBreakdown": {
         "base": 76,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 135.27,
-      "change": -0.61,
-      "volume": 14209018,
-      "quoteTime": "2026-12-30 14:55:00",
+      "price": 138.44,
+      "change": 2.28,
+      "volume": 16468899,
+      "quoteTime": "2026-12-31 14:57:15",
       "newsCount": 0,
       "newsSamples": []
     },
@@ -249,17 +249,17 @@
       "gapProduct": "高容MLCC",
       "duration": "结构性长期",
       "severity": "high",
-      "score": 76,
+      "score": 79,
       "scoreBreakdown": {
         "base": 72,
         "news": 0,
         "quote": 5,
-        "trend": -1
+        "trend": 2
       },
-      "price": 26.1,
-      "change": -2.47,
-      "volume": 37254985,
-      "quoteTime": "2026-12-30 14:55:00",
+      "price": 26.59,
+      "change": 1.92,
+      "volume": 32549175,
+      "quoteTime": "2026-12-31 14:57:18",
       "newsCount": 0,
       "newsSamples": []
     }
